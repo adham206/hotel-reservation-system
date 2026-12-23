@@ -1,0 +1,12 @@
+# NetBeans build output and personal settings
+/build/
+/dist/
+/nbproject/private/
+
+# Records saved by the program while it runs
+/data/
+
+# Compiled classes and system files
+*.class
+.DS_Store
+Thumbs.db
